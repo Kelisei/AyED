@@ -1,3 +1,8 @@
+<!-- plan-2021 -->
+> 📚 **Plan 2021 · Lic. en Sistemas** · `SI203` · 2.º año · 3.º semestre
+> [Índice del repo](INDICE.md) · [Índice central](https://github.com/Kelisei/facultad#plan-2021)
+<!-- /plan-2021 -->
+
 # AyED · Algoritmos y Estructuras de Datos
 
 Ejercicios y trabajos prácticos de **Algoritmos y Estructuras de Datos** (UNLP Informática): árboles, heaps, recursión y las prácticas de la cursada.
