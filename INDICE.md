@@ -18,4 +18,4 @@
 
 ## Es correlativa de
 
-- `SI306` — Conceptos y Paradigmas de Lenguajes de Programación — [3er · CPLP](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre1/CPLP)
+- `SI306` — Conceptos y Paradigmas de Lenguajes de Programación — [3er · CPLP](https://github.com/Kelisei/3er-anio-unlp/blob/main/Semestre1/CPLP/INDICE.md)
